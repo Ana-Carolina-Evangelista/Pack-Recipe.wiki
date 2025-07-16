@@ -10,3 +10,5 @@ significa Model View ViewModel
 MVC:
 significa Model View Control
 É um tipo de Arquitetura de dados que se separa em Model(Dados que obtém as informações usadas no app), View(representação visual do modelo), Control(conecta a View com o modelo). Uma ação é executada na View e recebida no control que por sua vez controla a lógica executada
+
+## UML (Diagrama de Caso de Uso)
