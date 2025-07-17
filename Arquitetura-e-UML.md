@@ -16,4 +16,9 @@ significa Model View Control
 * Teoricamente é mais fácil de ser aplicado
 
 ## UML (Diagrama de Caso de Uso)
-## Conclusão
+
+* UML significa Linguagem de modelagem unificada, são as ferramentas usadas para o desenvolvimento do diagrama de caso de uso
+* Um diagrama de uso mostra uma visão geral das interações entre sistema, ator(usuário) e os casos de uso. Se usa um Diagrama de caso de uso para visualizar as interações entre usuário e sistema, definir e organizar requisitos para o sistema, especificar contextos em que o sistema vai ser colocado em prática e modelar o fluxo do sistema montado.
+
+Um diagrama de caso de uso tem:
+Atores(Objetos/usuário externos que interagem com o sistema), sistemas(Sequencia de interações), metas(Resultado)
